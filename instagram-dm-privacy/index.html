@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy — Social IQ Organic Instagram Messaging</title>
+<style>
+body{font:17px/1.65 system-ui,sans-serif;max-width:760px;margin:48px auto;padding:0 24px;color:#222}
+h1{line-height:1.2}h2{font-size:1.2em;margin-top:2em}a{color:#075bad}
+.date{color:#666}footer{border-top:1px solid #ddd;margin-top:3em;padding-top:1em}
+</style>
+<main>
+<h1>Privacy — Instagram Messaging</h1>
+<p class="date">Effective date: December 9, 2026</p>
+<p>This notice describes Jonathan Chamberlin’s Instagram messaging tool,
+operated through the Meta application <strong>social iq organic</strong> for
+<strong>@jonathanpchamberlin</strong>. It describes the local messaging tool,
+not the separate Social IQ mobile application.</p>
+<h2>Current use</h2>
+<p>The tool is being tested with accounts controlled by its operator. It receives
+Instagram message events through Meta’s official API. Automatic replies are
+disabled. An operator may explicitly approve one test reply to the designated
+test account. The tool does not send unsolicited messages to prospects.</p>
+<h2>Information processed</h2>
+<ul>
+<li>Incoming text, message IDs, sender and recipient Instagram identifiers,
+message timestamps, and local receipt times.</li>
+<li>The test sender’s Instagram username, checked through Meta before replying.</li>
+<li>Approved reply text, API message ID, send status, and any available echo or
+read receipts and operator confirmation.</li>
+<li>Operational request timestamps, response codes, event counts, and failure
+categories. Diagnostic logs exclude message text, raw payloads and credentials.</li>
+</ul>
+<p>The current version records text messages. It does not download attached
+photos, audio or videos or import historical conversations. It can record any
+text DM Meta delivers for the configured main account; the restriction to the
+designated test account applies to sending replies, not to incoming storage.</p>
+<h2>Purpose and sharing</h2>
+<p>Information is used to receive messages, prevent duplicate processing, verify
+the controlled test sender, send an approved response and diagnose delivery.
+The tool does not sell messaging data, use it for advertising, send it to an LLM,
+or connect it to analytics, Notion, Google Sheets or Calendly.</p>
+<p>Meta processes Instagram communications under its own terms and privacy
+policies. A Cloudflare HTTPS tunnel carries webhook traffic to the operator’s
+Mac and terminates HTTPS. Cloudflare may process traffic and connection metadata
+under its own policies. GitHub Pages hosts this notice and may process visitor
+connection information. The messaging database is not hosted on GitHub Pages.</p>
+<h2>Local storage and security</h2>
+<p>Message records are stored in a SQLite database on the operator’s Mac.
+Operating-system file permissions restrict access; the database is not itself
+encrypted. Credentials are stored separately from source code and are not
+published. Network API calls use HTTPS. These measures do not eliminate every
+security risk.</p>
+<h2 id="deletion">Retention and deletion requests</h2>
+<p>There is currently no automatic retention expiry. Local records remain until
+the operator deletes them. To request access or deletion, email
+<a href="mailto:socialiqapp@gmail.com">socialiqapp@gmail.com</a> and identify
+the Instagram account involved. Do not send passwords or access tokens. The
+operator may need to verify that the request concerns your account.</p>
+<p>Deleting local records does not delete the corresponding Instagram messages
+or records retained independently by Meta or transport providers. Manage those
+records through the relevant provider.</p>
+<h2>Changes</h2>
+<p>This notice will be updated before materially different messaging uses or
+integrations are introduced.</p>
+<footer>Contact: <a href="mailto:socialiqapp@gmail.com">socialiqapp@gmail.com</a></footer>
+</main>
+</html>
